@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    max-width: 600px;
+    margin: auto;
+}
+
+.panel {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 8px;
+}
+
+button {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.completada {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.error {
+    color: red;
+}
+
+.editar {
+    background-color: #0808b3; 
+    color: rgb(249, 250, 250);
+    border: none;
+    border-radius: 5px;
+}
+
+.eliminar {
+    background-color: #f4190a;
+    color: rgb(8, 8, 8);
+    border: none;
+    border-radius: 5px;
+}
+
+.editar:hover {
+    background-color: #1ba4a9;
+}
+
+.eliminar:hover {
+    background-color: #d32f2f;
+}
